@@ -1,0 +1,103 @@
+.box {
+      background-image: url(images/homes.jpeg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      height:100%;
+     
+}
+.foot{
+  background-color:black;
+}
+.welcome{
+  background-image: url("images/back - Copy.jpg");
+  color:black;
+  height: 200px;
+}
+.welcome p{
+  font-size:20px;
+}  
+
+
+.rest{
+  font-weight:bolder ;
+  font-size: 35px;
+}
+.keela{
+  margin-top:100px;
+  font-size: 36px;
+}
+.mee{
+  margin-top:100px;
+  color:#b33c00;
+  font-size: 36px;
+  font-weight: bold;
+}
+.muu{
+ background-size: cover;
+  height:100%;
+}
+.see{
+  font-size:25px;
+  color:#b33c00;
+}
+.off{
+  color:#b33c00;
+  font-size: 36px;
+  font-weight: bold;
+  margin-top:100px;
+}
+.offs{
+  margin-top:20px;
+  color:#b33c00;
+  font-size: 36px;
+  font-weight: bold;
+}
+.abo{
+  margin-top:100px;
+  text-align: center;
+}
+.ho{
+  background-color: #fff5ec;
+}
+.zoom-wrapper{
+  
+   overflow:hidden;
+  border-radius:16px;
+}
+.zoom-wrapper img{
+  object-fit:cover;
+  transition:transition 0.8s ease;
+  
+}
+.zoom-wrapper:hover img{
+  transform:scale(1.2);
+}
+.main-heading {
+  text-align: center;
+  font-size: 36px;
+  color: #b33c00;
+  margin-top:120px;
+  font-weight: bold;
+}
+.accordion-button {
+  background-color: #fff5ec;
+  color: #b33c00;
+  font-weight: 600;
+}
+.accordion-body {
+  background-color: #ffffff;
+  color: #333;
+}
+.zoom-hammer{
+  
+  overflow:hidden;
+ border-radius:16px;
+}
+.zoom-hammer img{
+ object-fit:cover;
+ transition:transition 0.8s ease;
+ 
+}
+.zoom-hammer:hover img{
+ transform:scale(1.2);
+}
